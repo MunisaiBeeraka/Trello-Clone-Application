@@ -17,7 +17,7 @@ function Header() {
       </div>
 
       <div className="theme">
-        <ThemeToggle onThemeChange={setTheme} /> {/* 🔥 pass callback */}
+        <ThemeToggle onThemeChange={setTheme} />
       </div>
     </header>
   );
